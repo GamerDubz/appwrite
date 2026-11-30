@@ -39,6 +39,7 @@ Table of Contents:
     - [Server](#server)
 - [Architecture](#architecture)
 - [Contributing](#contributing)
+- [Agent skills marketplace](#agent-skills-marketplace)
 - [Security](#security)
 - [Follow Us](#follow-us)
 - [License](#license)
@@ -292,6 +293,10 @@ The Appwrite API layer was designed to be extremely fast by leveraging in-memory
 All code contributions, including those of people having commit access, must go through a pull request and be approved by a core developer before being merged. This is to ensure a proper review of all the code.
 
 We truly :heart: pull requests! If you wish to help, you can learn more about how you can contribute to this project in the [contribution guide](CONTRIBUTING.md).
+
+## Agent skills marketplace
+
+Coding agents working **on this repository** can load contributor skills from the in-repo marketplace (architecture, HTTP modules, tests, collections, Console, and contribution workflow). Manifests: [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json), [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json), [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json). Skills live under [`skills/`](skills/). The bundled MCP entry in [`.mcp.json`](.mcp.json) points at the hosted Appwrite MCP server. For building apps *with* Appwrite SDKs, use the published [agent skills](https://appwrite.io/docs/tooling/ai/skills) instead.
 
 ## Security
 

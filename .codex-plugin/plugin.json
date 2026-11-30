@@ -1,0 +1,50 @@
+{
+  "name": "appwrite",
+  "version": "0.1.0",
+  "description": "Agent skills for contributing to the Appwrite server: architecture, HTTP modules, tests, collections, Console, and contribution workflow. Bundles the hosted Appwrite MCP server.",
+  "author": {
+    "name": "Appwrite",
+    "email": "team@appwrite.io",
+    "url": "https://appwrite.io"
+  },
+  "homepage": "https://github.com/appwrite/appwrite",
+  "repository": "https://github.com/appwrite/appwrite",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "appwrite",
+    "baas",
+    "php",
+    "swoole",
+    "utopia",
+    "backend",
+    "self-hosted",
+    "mcp",
+    "skills",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Appwrite",
+    "shortDescription": "Contribute to the Appwrite server with architecture, module, test, and Console skills.",
+    "longDescription": "Skills that teach coding agents how this repository is structured and how to change it safely: platform modules and HTTP actions, e2e and unit testing, project collections and shared-tables rules, Console (apps/console) conventions, and the contribution process. Includes the OAuth-hosted Appwrite MCP server at https://mcp.appwrite.io/ for live project context. Agent-agnostic agent-skills marketplace; works with Codex, Claude Code, and other clients that read these manifests.",
+    "developerName": "Appwrite",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://appwrite.io",
+    "privacyPolicyURL": "https://appwrite.io/privacy",
+    "termsOfServiceURL": "https://appwrite.io/terms",
+    "brandColor": "#FD366E",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png",
+    "defaultPrompt": [
+      "Add a new REST endpoint following Appwrite module conventions.",
+      "Write e2e tests for a Teams API change.",
+      "Explain where to put a new Utopia vs Appwrite domain library."
+    ]
+  }
+}
